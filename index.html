@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Omelette Recipe</title>
+    <style>
+      /* reset & box sizing */
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        background-color: hsl(30, 54%, 90%);
+        margin: 0;
+
+        line-height: 1.4;
+        padding: 10px;
+        color:hsl(30, 10%, 34%);
+      }
+    
+      .box{
+        background-color: hsl(330, 100%, 98%);
+        border-radius: none;
+        line-height: 40px;
+         padding: 12px 14px;
+      }
+
+      .container {
+        background:  hsl(0, 0%, 100%);
+        border-radius: 20px;
+        max-width: 600px;
+        width: 100%;
+        margin: 20px auto;
+        padding: 20px 18px;
+      }
+
+      img {
+        width: 100%;
+        display: block;
+        margin-bottom: 20px;
+        border-radius: 8px;
+        object-fit: cover;
+      }
+
+      h1 {
+        font-size: 1.9rem;
+        margin: 0 0 8px;
+      }
+      h2 {
+        font-size: 1.5rem;
+        margin: 0 0 8px;
+        color:  hsl(14, 45%, 36%);
+      }
+      h3 {
+        font-size: 1.2rem;
+        margin: 0 0 6px;
+        color:hsl(332, 51%, 32%);
+      }
+
+      .section {
+        margin-bottom: 24px;
+      }
+
+
+      .cal {
+        display: inline;
+        margin-left: 100px;
+      }
+      .kcal {
+        display: inline-block;
+        margin-left: 80px;
+        color: brown;
+      }
+      .pro {
+        margin-left: 100px;
+        display: inline-block;
+      }
+
+      .fat {
+        margin-left: 100px;
+        display: inline-flex;
+      }
+      .car {
+        display: inline;
+        margin-left: 100px;
+      }
+      .kcal {
+        display: inline-block;
+        margin-left: 120px;
+        color: hsl(14, 45%, 36%);
+      }
+      .g {
+        display: inline-block;
+        margin-left: 140px;
+        color: hsl(14, 45%, 36%);
+      }
+      .pg {
+        display: inline-block;
+        margin-left: 130px;
+        color: hsl(14, 45%, 36%);
+      }
+      .fg {
+        display: inline-block;
+        margin-left: 160px;
+        color: hsl(14, 45%, 36%);
+      }
+
+      /* responsive  */
+
+      @media (max-width: 600px) {
+        h1 {
+          font-size: 1.6rem;
+        }
+        h2 {
+          font-size: 1.3rem;
+        }
+      }
+      @media (max-width: 400px) {
+        body {
+          font-size: 14px;
+        }
+        .container {
+          padding: 16px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <img src="./assets/images/image-omelette.jpeg" alt="Simple omelette on a plate" />
+
+      <div class="section">
+        <div class="one">
+          <h1>Simple Omelette Recipe</h1>
+          <p>
+            An easy and quick dish, perfect for any meal. This classic omelette
+            combines beaten eggs cooked to perfection, optionally filled with
+            your choice of cheese, vegetables, or meats.
+          </p>
+        </div>
+      </div>
+
+      <div class="section box">
+        <h3>Preparation time</h3>
+        <ul>
+          <li><strong>Total:</strong> Approximately 10 minutes</li>
+          <li><strong>Preparation:</strong> 5 minutes</li>
+          <li><strong>Cooking:</strong> 5 minutes</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <div class="two">
+          <h2>Ingredients</h2>
+          <ul>
+            <li>2 - 3 large eggs</li>
+            <li>Salt, to taste</li>
+            <li>Pepper, to taste</li>
+            <li>1 tablespoon of butter or oil</li>
+            <li>
+              Optional fillings: cheese, diced vegetables, cooked meats, herbs
+            </li>
+          </ul>
+          <hr />
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="three">
+          <h2>Instructions</h2>
+          <ol>
+            <li>
+              <strong>Beat the eggs:</strong> In a bowl, beat the eggs with a
+              pinch of salt and pepper until well mixed. Add a tablespoon of
+              water or milk for a fluffier texture.
+            </li>
+            <li>
+              <strong>Heat the pan:</strong> Place a non-stick frying pan over
+              medium heat and add butter or oil.
+            </li>
+            <li>
+              <strong>Cook:</strong> Pour the beaten eggs into the pan, let them
+              set slightly, add fillings if desired, fold, and serve hot.
+            </li>
+          </ol>
+
+          <hr />
+
+          <h2>Nutrition</h2>
+          <p>The values below are per serving without additional fillings.</p>
+
+          <div class="nutrition">
+            <p class="cal">Calories</p>
+            <p class="kcal"><b>277kcal</b></p>
+            <hr />
+            <p class="car">Carbs</p>
+            <p class="g"><b>0g</b></p>
+            <hr />
+            <p class="pro">Protein</p>
+            <p class="pg"><b>20g</b></p>
+            <hr />
+            <p class="fat">Fat</p>
+            <p class="fg"><b>22g</b></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+#img{
+  background-image: url("./assets/images/image-omelette.jpeg");
+  background-repeat: no-repeat;
+  height: 300px;
+  width: 80%;
+  background-size: contain;
+}
